@@ -2,11 +2,9 @@
 
 Flask app that puts live crypto prices, news and market sentiment on one page. No API keys.
 
-| Section | Source |
-| --- | --- |
-| Prices and market caps | CoinGecko public API, with Binance public market data as backup |
-| News | Cointelegraph and Decrypt RSS feeds, headline tone scored with VADER |
-| Fear & Greed Index | Alternative.me |
+* Prices and market caps for 14 coins, with a backup feed if the first one fails
+* Headlines, with tone scored by VADER
+* Fear & Greed Index: today, yesterday, last week and last month
 
 ## Structure
 
