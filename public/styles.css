@@ -60,7 +60,7 @@ h2 { font-size: 1.5rem; font-weight: 700; letter-spacing: -0.02em; }
 
 .row {
   display: grid;
-  grid-template-columns: minmax(8.5rem, 1.2fr) 6.5rem minmax(9rem, 1.4fr) 5.5rem;
+  grid-template-columns: minmax(0, 1.2fr) 6rem minmax(8rem, 1.4fr) 5rem;
   align-items: center;
   gap: 1rem;
   width: 100%;
@@ -71,7 +71,6 @@ h2 { font-size: 1.5rem; font-weight: 700; letter-spacing: -0.02em; }
 .row.head { color: var(--soft); font-size: 0.95rem; }
 button.row:hover { background: var(--tint); }
 button.row[aria-pressed="true"] { background: var(--mark); }
-.row span { font-variant-numeric: tabular-nums; }
 .row .name { font-weight: 600; }
 .row .name small { font-size: 0.9rem; font-weight: 400; color: var(--soft); margin-left: 0.35rem; }
 .row .right { text-align: right; }
@@ -94,7 +93,7 @@ article:first-child a { font-size: 1.6rem; line-height: 1.15; letter-spacing: -0
 footer { padding-block: 1.5rem 3rem; font-size: 0.95rem; }
 .phone { display: none; }
 
-@media (max-width: 860px) {
+@media (max-width: 980px) {
   header, main, footer { padding-inline: 1.1rem; }
   h1 { padding: 1.5rem 0 2.25rem; }
   .sheet { grid-template-columns: minmax(0, 1fr); }
