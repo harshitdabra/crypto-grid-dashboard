@@ -64,7 +64,7 @@ function drawNews() {
     const list = coin ? state.news.filter((n) => n.coins.includes(coin.coin)) : state.news;
     $('news-hint').innerHTML = coin
         ? `Showing ${esc(coin.full_name)}. <button class="clear">Show all headlines</button>`
-        : 'Latest from Cointelegraph and Decrypt.';
+        : 'Latest crypto headlines.';
     const clear = $('news-hint').querySelector('button');
     if (clear) clear.onclick = () => { state.picked = null; drawPrices(); drawNews(); };
     $('news').innerHTML = list.length
